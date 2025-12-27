@@ -32,12 +32,12 @@ export default function Home() {
               <div className="flex items-center space-x-3 mb-8">
                 <Heart className="h-7 w-7 text-slate-400" />
                 <h1 className="text-xl font-medium text-white">
-                  Donasi untuk Kebaikan
+                  Payment Farel
                 </h1>
               </div>
 
               <h2 className="text-4xl md:text-5xl font-bold leading-tight text-white mb-6">
-                Satu Sentuhan, Ribuan Harapan
+                Pembayaran Realtime
               </h2>
 
               <p className="text-slate-400 leading-relaxed mb-8">
@@ -51,7 +51,7 @@ export default function Home() {
                 whileTap={{ scale: 0.98 }}
                 className="mt-2 inline-flex items-center justify-center rounded-xl bg-white text-black px-6 py-3 text-sm font-medium transition hover:bg-slate-200"
               >
-                Mulai Donasi Sekarang
+                Mulai Payment Sekarang
                 <ArrowRight className="ml-2 h-4 w-4" />
               </motion.a>
 
@@ -71,11 +71,11 @@ export default function Home() {
                   className="max-w-xs"
                 >
                   <p className="text-sm text-slate-300 mb-2">
-                    Donasi Anda membantu mereka yang membutuhkan
+                    Detail Pembayaran
                   </p>
                   <div className="h-px bg-slate-700 w-16 mx-auto mb-3"></div>
                   <p className="text-xs text-slate-500">
-                    Scan QRIS untuk memberikan donasi
+                    Scan QRIS untuk pembayaran
                   </p>
                 </motion.div>
               </div>
@@ -112,11 +112,11 @@ export default function Home() {
                   <div className="h-6 w-6 rounded bg-gradient-to-br from-slate-700 to-slate-800"></div>
                 </div>
                 <p className="text-sm text-slate-400">
-                  Scan QRIS untuk memberikan donasi
+                  Scan QRIS untuk pembayaran
                 </p>
               </div>
               <p className="text-center text-xs text-slate-600">
-                Donasi Anda membantu mereka yang membutuhkan
+                Detail Pembayaran
               </p>
             </motion.div>
           </div>
@@ -127,12 +127,12 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row items-center justify-center space-y-1 sm:space-y-0 sm:space-x-2">
             <span>Powered by</span>
             <a
-              href="https://maelyn.my.id"
+              href="https://farel.biz.id"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-400 font-medium hover:text-slate-600 transition"
             >
-              Maelyn Group
+              Farel
             </a>
             <span className="hidden sm:inline text-slate-800">•</span>
             <span>Payment Gateway by</span>
